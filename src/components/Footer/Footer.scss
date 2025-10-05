@@ -1,0 +1,134 @@
+.footer {
+  width: 1440px;  
+  height: 440px;   
+  background: #000;
+  color: #fff;
+  padding: 3rem 2rem;
+
+
+  .container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    height: calc(100% - 60px);
+  }
+
+  &__col {
+    .footer__title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .footer__subtitle {
+      font-size: 1rem;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer__text {
+      font-size: 0.9rem;
+      color: #bbb;
+      margin-bottom: 0.5rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+
+      li {
+        margin: 0.4rem 0;
+
+        a {
+          color: #bbb;
+          text-decoration: none;
+          transition: color 0.3s;
+
+          &:hover {
+            color: #fff;
+          }
+        }
+      }
+    }
+
+    .footer__form {
+      display: flex;
+      margin-top: 1rem;
+
+      input {
+        flex: 1;
+        padding: 0.6rem;
+        border: none;
+        outline: none;
+        border-radius: 4px 0 0 4px;
+      }
+
+      button {
+        background: #333;
+        color: #fff;
+        border: none;
+        padding: 0.6rem 1rem;
+        cursor: pointer;
+        border-radius: 0 4px 4px 0;
+
+        &:hover {
+          background: #444;
+        }
+      }
+    }
+
+    .footer__download {
+      margin-top: 1rem;
+
+      .footer__apps {
+        display: flex;
+        align-items: center;
+        margin-top: 0.5rem;
+
+        .qr {
+          width: 70px;
+          height: 70px;
+        }
+
+        .footer__badges {
+          display: flex;
+          flex-direction: column;
+          margin-left: 1rem;
+
+          img {
+            width: 120px;
+            margin-bottom: 0.5rem;
+          }
+        }
+      }
+    }
+  }
+
+  &__bottom {
+    border-top: 1px solid #333;
+    padding-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    p {
+      color: #bbb;
+      font-size: 0.85rem;
+    }
+
+    .footer__socials {
+      display: flex;
+      gap: 1rem;
+
+      a {
+        color: #bbb;
+        font-size: 1.2rem;
+        transition: color 0.3s;
+
+        &:hover {
+          color: #fff;
+        }
+      }
+    }
+  }
+}

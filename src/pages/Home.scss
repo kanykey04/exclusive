@@ -1,0 +1,65 @@
+.navbar{
+       width: 1170px;
+       height: 38px;
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+
+       .ex{
+          width: 118px;
+          height: 24px;
+
+          p{
+            color: var(--Text2, rgba(0, 0, 0, 1)); 
+            font-family: Inter;
+            font-size: 24px;
+            font-weight: 700;
+            line-height: 24px;
+            letter-spacing: 3%;
+            text-align: left;
+
+          }
+       }
+        .home{
+            width: 367px;
+            height: 24px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+           
+            
+
+            p{
+                color: var(--Text2, rgba(0, 0, 0, 1)); 
+                font-family: Poppins;
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 24px;
+                letter-spacing: 0%;
+                text-align: center;
+
+            }
+        }
+        .in{           
+          width: 395px;
+          height: 38px;
+
+          display: flex;
+          justify-content: flex-start;
+          align-items: center;
+           
+              
+          input{
+            color: var(--Text2, rgba(0, 0, 0, 1)); 
+            font-family: Poppins;
+            font-size: 12px;
+            font-weight: 400;
+            line-height: 18px;
+            letter-spacing: 0%;
+           margin-left: 300px;
+            
+          }
+        }
+    }
+
